@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Gabriela, mi destino 🍓</title>
+    <style>
+        /* --- Estilos Sofisticados y Elegantes --- */
+        :root {
+            --bg-gradient: linear-gradient(180deg, #fbf7f5 0%, #f3e8e6 100%);
+            --accent-gold: #c3a492;
+            --strawberry-red: #bd3a42;
+            --text-dark: #2c2523;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg-gradient);
+            font-family: 'Playfair Display', 'Didot', 'Georgia', serif;
+            color: var(--text-dark);
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* --- Animación de Naturaleza Elegante (Fresas y Brillos) --- */
+        .ambient-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .element {
+            position: absolute;
+            user-select: none;
+            opacity: 0;
+            animation: floatDown linear infinite;
+        }
+
+        @keyframes floatDown {
+            0% {
+                transform: translateY(-10%) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% {
+                transform: translateY(110vh) translateX(50px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* --- Contenedor Principal (Glassmorphism de Lujo) --- */
+        .luxury-box {
+            position: relative;
+            z-index: 10;
+            max-width: 550px;
+            width: 85%;
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(44, 37, 35, 0.08);
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .header-title {
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: 2px;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+            font-style: italic;
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--accent-gold);
+            margin-bottom: 35px;
+        }
+
+        /* --- Poema Continuo --- */
+        .verse {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: #4a3e3b;
+            margin-bottom: 25px;
+            opacity: 0;
+            transform: translateY(15px);
+            animation: fadeInVerse 1.5s forwards ease-out;
+        }
+
+        @keyframes fadeInVerse {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Botón "El Pacto" --- */
+        .btn-gold {
+            background: transparent;
+            border: 1px solid var(--accent-gold);
+            color: var(--text-dark);
+            padding: 14px 32px;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            margin-top: 20px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .btn-gold:hover {
+            background: var(--text-dark);
+            color: #fff;
+            border-color: var(--text-dark);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* --- Carta Final Devastadora --- */
+        .tears-letter {
+            display: none;
+            margin-top: 35px;
+            padding-top: 35px;
+            border-top: 1px solid rgba(195, 164, 146, 0.3);
+            text-align: left;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #332a28;
+            animation: revealLetter 1.5s forwards ease-in-out;
+        }
+
+        @keyframes revealLetter {
+            from { opacity: 0; max-height: 0; }
+            to { opacity: 1; max-height: 1000px; }
+        }
+
+        .highlight {
+            color: var(--strawberry-red);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ambient-container" id="ambientContainer"></div>
+
+    <div class="luxury-box">
+        <div class="header-title">Gabriela</div>
+        <div class="subtitle">Mírate... eres arte</div>
+
+        <div class="verse" style="animation-delay: 0.4s;">
+            "A veces la vida te cruza con personas que no buscas, pero que terminan siendo todo lo que necesitabas. Qué increíble coincidencia haber coincidido en este mundo contigo."
+        </div>
+
+        <div class="verse" style="animation-delay: 1.2s;">
+            "Me encanta ver cómo te emocionas con las cosas pequeñas, como con las <span class="highlight">fresas</span>... y me di cuenta de que mi meta favorita ahora es esa: ser el motivo constante detrás de tus sonrisas."
+        </div>
+
+        <button class="btn-gold" id="actionBtn" onclick="openHeart()">Toca aquí si me quieres</button>
+
+        <div class="tears-letter" id="finalLetter">
+            <strong>Gaby...</strong><br><br>
+             Quiero que entiendas que lo mío contigo no es un capricho temporal. Me gustas con una madurez y una ternura que me desarman por completo. <br><br>
+            Me enamora tu caos, tu paz, tu forma de mirar y el espacio que creas en mi mente cada vez que no estás. No quiero que seas un capítulo efímero en mi vida; quiero cuidar tu corazón, consentirte con detalles y asegurarme de que nunca olvides lo valiosa, única y perfecta que eres para mí.<br><br>
+            <span style="font-style: italic; color: var(--accent-gold); display: block; text-align: center; margin-top: 20px;">Te amo Hermosa Gaby ❤️ ✨</span>
+        </div>
+    </div>
+
+    <script>
+        // Generador de ambiente refinado (fresas estéticas y destellos de luz)
+        const container = document.getElementById('ambientContainer');
+        const elements = ['🍓', '✨', '🌸', '🍓']; // Combinación sutil
+
+        function spawnElement() {
+            const el = document.createElement('div');
+            el.classList.add('element');
+            el.innerText = elements[Math.floor(Math.random() * elements.length)];
+            
+            el.style.left = Math.random() * 100 + 'vw';
+            
+            // Tamaños más pequeños para que sea sutil y fino
+            const scale = Math.random() * 15 + 12;
+            el.style.fontSize = scale + 'px';
+            
+            // Velocidades lentas, estilo cinemático
+            const duration = Math.random() * 5 + 6; 
+            el.style.animationDuration = duration + 's';
+            
+            container.appendChild(el);
+            
+            setTimeout(() => {
+                el.remove();
+            }, duration * 1000);
+        }
+
+        // Aparecen espaciadas para mantener la elegancia
+        setInterval(spawnElement, 700);
+
+        function openHeart() {
+            const letter = document.getElementById('finalLetter');
+            const btn = document.getElementById('actionBtn');
+            
+            letter.style.display = 'block';
+            btn.style.display = 'none';
+            
+            // Desplazamiento ultra suave hacia la carta
+            setTimeout(() => {
+                letter.scrollIntoView({ behavior: 'smooth' });
+            }, 100);
+        }
+    </script>
+</body>
+</html>
